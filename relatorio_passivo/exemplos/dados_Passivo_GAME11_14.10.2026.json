@@ -1,0 +1,508 @@
+{
+ "fundo": {
+  "ticker": "GAME11"
+ },
+ "data": "14/10/2026",
+ "highlights": {
+  "preco_fech": 8.57,
+  "preco_max": 8.77,
+  "preco_min": 8.57,
+  "fech_d1": 8.61,
+  "preco_med": 8.68,
+  "var_pmxpf": -0.012672811059907769,
+  "variacao": -0.00464576074332162,
+  "var_ifix_seg": -0.0008916240265796215,
+  "var_ifix": 0.0006656256248149558,
+  "vol_total_mm": 0.27059773000000004,
+  "volume_b3": 0.7052969502407704,
+  "daytrade": 0.2947030497592295
+ },
+ "market_maker": {
+  "top_sold": [
+   {
+    "nome": "XP",
+    "volume": 142.11549,
+    "part_dia": 0.5252,
+    "part_mes": 0.639694117898259,
+    "preco_medio": 8.6688
+   },
+   {
+    "nome": "IDEAL",
+    "volume": 63.30256,
+    "part_dia": 0.2339,
+    "part_mes": 0.034939463884895945,
+    "preco_medio": 8.699
+   },
+   {
+    "nome": "UBS",
+    "volume": 26.31776,
+    "part_dia": 0.0973,
+    "part_mes": 0.12527795503113648,
+    "preco_medio": 8.7087
+   },
+   {
+    "nome": "BTG PACTUAL",
+    "volume": 21.81787,
+    "part_dia": 0.0806,
+    "part_mes": 0.10711960601547237,
+    "preco_medio": 8.7271
+   },
+   {
+    "nome": "INTER",
+    "volume": 8.23523,
+    "part_dia": 0.0304,
+    "part_mes": 0.02599874083521662,
+    "preco_medio": 8.6961
+   },
+   {
+    "nome": "NU INVEST",
+    "volume": 5.03916,
+    "part_dia": 0.018600000000000002,
+    "part_mes": 0.028197963171273627,
+    "preco_medio": 8.7334
+   },
+   {
+    "nome": "GENIAL",
+    "volume": 1.0672300000000001,
+    "part_dia": 0.0039000000000000003,
+    "part_mes": 0.011091675198809712,
+    "preco_medio": 8.6767
+   },
+   {
+    "nome": "Others",
+    "volume": 2.7024299999999997,
+    "part_dia": 0.0099,
+    "part_mes": 0.027680477964936223,
+    "preco_medio": 8.691666666666668
+   }
+  ],
+  "top_bought": [
+   {
+    "nome": "ATIVA",
+    "volume": 86.98435,
+    "part_dia": 0.3215,
+    "part_mes": 5.601693149584981e-06,
+    "preco_medio": 8.6984
+   },
+   {
+    "nome": "XP",
+    "volume": 77.67821,
+    "part_dia": 0.2871,
+    "part_mes": 0.25303123182367276,
+    "preco_medio": 8.6811
+   },
+   {
+    "nome": "DAYCOVAL",
+    "volume": 65.11287,
+    "part_dia": 0.24059999999999998,
+    "part_mes": 0.3540660349592646,
+    "preco_medio": 8.6817
+   },
+   {
+    "nome": "UBS",
+    "volume": 28.92241,
+    "part_dia": 0.1069,
+    "part_mes": 0.12490766273479985,
+    "preco_medio": 8.688
+   },
+   {
+    "nome": "NU INVEST",
+    "volume": 3.0118899999999997,
+    "part_dia": 0.0111,
+    "part_mes": 0.03333706247370888,
+    "preco_medio": 8.7049
+   },
+   {
+    "nome": "INTER",
+    "volume": 2.53382,
+    "part_dia": 0.009399999999999999,
+    "part_mes": 0.02531174159898999,
+    "preco_medio": 8.6184
+   },
+   {
+    "nome": "BTG PACTUAL",
+    "volume": 2.29054,
+    "part_dia": 0.0085,
+    "part_mes": 0.11732393853268357,
+    "preco_medio": 8.6763
+   },
+   {
+    "nome": "Others",
+    "volume": 4.06364,
+    "part_dia": 0.0151,
+    "part_mes": 0.0920167261837308,
+    "preco_medio": 8.68118
+   }
+  ],
+  "saldo": [
+   {
+    "nome": "XP",
+    "saldo": -64.43728
+   },
+   {
+    "nome": "IDEAL",
+    "saldo": -63.30256
+   },
+   {
+    "nome": "BTG PACTUAL",
+    "saldo": -19.527330000000003
+   },
+   {
+    "nome": "INTER",
+    "saldo": -5.70141
+   },
+   {
+    "nome": "NU INVEST",
+    "saldo": -2.02727
+   },
+   {
+    "nome": "NECTON",
+    "saldo": -0.874
+   },
+   {
+    "nome": "MIRAE",
+    "saldo": -0.47304
+   },
+   {
+    "nome": "ITAU",
+    "saldo": -0.4125
+   }
+  ]
+ },
+ "participacao_pf_pj": {
+  "faixas": [
+   "0-1k",
+   "1k-5k",
+   "5k-20k",
+   "20k-50k",
+   "50k-100k",
+   "100k-500k",
+   "500k-1M",
+   "1M-3M",
+   "3M-15M",
+   ">15M"
+  ],
+  "venda_pf": [
+   2.93,
+   9.7,
+   0,
+   2.73,
+   0,
+   11.38,
+   0,
+   0,
+   0,
+   0
+  ],
+  "venda_pj": [
+   0,
+   0,
+   0,
+   7.16,
+   0,
+   33.12,
+   0,
+   0,
+   32.97,
+   0
+  ],
+  "compra_pf": [
+   4.81,
+   3.91,
+   9.32,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "compra_pj": [
+   0,
+   2.31,
+   0,
+   0,
+   0,
+   45.52,
+   0,
+   0,
+   0,
+   34.14
+  ]
+ },
+ "vendedores": {
+  "lista": [
+   {
+    "nome": "XTX MARKETS TRADING LIMITED",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PJ",
+    "valor": 62.36389,
+    "cat_atual": "50k-100k"
+   },
+   {
+    "nome": "FDO INV IMOB - FII RBR RENDIMENTO HIGH GRADE",
+    "cat_antiga": "3M-15M",
+    "pf_pj": "PJ",
+    "valor": 62.07251,
+    "cat_atual": "3M-15M"
+   },
+   {
+    "nome": "JULIEN AVRIL",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PF",
+    "valor": 21.425,
+    "cat_atual": "100k-500k"
+   },
+   {
+    "nome": "XP INVESTIMENTOS CCTVM S/A",
+    "cat_antiga": "20k-50k",
+    "pf_pj": "PJ",
+    "valor": 13.48061,
+    "cat_atual": "5k-20k"
+   },
+   {
+    "nome": "ALAN DE SOUSA MENDES",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PF",
+    "valor": 4.285,
+    "cat_atual": "0-1k"
+   },
+   {
+    "nome": "EDSON DE MARQUES",
+    "cat_antiga": "20k-50k",
+    "pf_pj": "PF",
+    "valor": 4.285,
+    "cat_atual": "20k-50k"
+   },
+   {
+    "nome": "MARCIA REJANE LUCENA",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PF",
+    "valor": 3.75366,
+    "cat_atual": "0-1k"
+   },
+   {
+    "nome": "RODRIGO BERNARDELLO UNZUETA",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PF",
+    "valor": 2.8538099999999997,
+    "cat_atual": "0-1k"
+   },
+   {
+    "nome": "DANILO VALDIR RODRIGUES",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PF",
+    "valor": 2.07394,
+    "cat_atual": "0-1k"
+   },
+   {
+    "nome": "ELIANDRO FURLANETTO BORGES",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PF",
+    "valor": 2.03109,
+    "cat_atual": "0-1k"
+   }
+  ],
+  "total": 178.62451
+ },
+ "compradores": {
+  "lista": [
+   {
+    "nome": "INTER HEDGE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILI",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PJ",
+    "valor": 85.7,
+    "cat_atual": "100k-500k"
+   },
+   {
+    "nome": "GUARDIAN STRATEGY FII DE RL",
+    "cat_antiga": ">15M",
+    "pf_pj": "PJ",
+    "valor": 64.275,
+    "cat_atual": ">15M"
+   },
+   {
+    "nome": "VITOR ANTONIO ARALDI FACCIN",
+    "cat_antiga": "5k-20k",
+    "pf_pj": "PF",
+    "valor": 8.57,
+    "cat_atual": "5k-20k"
+   },
+   {
+    "nome": "MAURI ANTONIO TENELLI",
+    "cat_antiga": "5k-20k",
+    "pf_pj": "PF",
+    "valor": 3.7793699999999997,
+    "cat_atual": "5k-20k"
+   },
+   {
+    "nome": "GLAUZYONES ESTEVES DO REGO",
+    "cat_antiga": "5k-20k",
+    "pf_pj": "PF",
+    "valor": 3.428,
+    "cat_atual": "5k-20k"
+   },
+   {
+    "nome": "NATALIA MOURA GOMES LEAL",
+    "cat_antiga": "0-1k",
+    "pf_pj": "PF",
+    "valor": 3.35087,
+    "cat_atual": "1k-5k"
+   },
+   {
+    "nome": "RIGEL COVE LP",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PJ",
+    "valor": 2.6309899999999997,
+    "cat_atual": "1k-5k"
+   },
+   {
+    "nome": "JOSE ADENAWER FELICIO DE OLIVEIRA",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PF",
+    "valor": 2.2710500000000002,
+    "cat_atual": "1k-5k"
+   },
+   {
+    "nome": "LIRO ZUGE",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PJ",
+    "valor": 1.714,
+    "cat_atual": "1k-5k"
+   },
+   {
+    "nome": "RUY JINYTI KINUKAWA",
+    "cat_antiga": "1k-5k",
+    "pf_pj": "PF",
+    "valor": 0.857,
+    "cat_atual": "1k-5k"
+   }
+  ],
+  "total": 176.57628
+ },
+ "cotas_faixa": {
+  "pf_faixa": [
+   1.12,
+   2.75,
+   4.46,
+   2.49,
+   1.17,
+   1.73,
+   1.2,
+   3.42,
+   1.56,
+   0.0
+  ],
+  "pj_faixa": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.74,
+   0.0,
+   0.0,
+   12.06,
+   66.77
+  ],
+  "cotistas": [
+   78.4,
+   14.6,
+   5.6,
+   1.0,
+   0.2,
+   0.1,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pf": 0.19879936510520763,
+  "pj": 0.8012006348947924,
+  "mov": {
+   "entrada_dia": 22,
+   "saida_dia": 30,
+   "entrada_mes": 381,
+   "saida_mes": 344,
+   "total": 20338
+  },
+  "maiores": [
+   {
+    "nome": "GUARDIAN",
+    "categoria": ">15M",
+    "valor": 93251.48978
+   },
+   {
+    "nome": "CAPITANIA",
+    "categoria": ">15M",
+    "valor": 37322.51283
+   },
+   {
+    "nome": "FATOR",
+    "categoria": ">15M",
+    "valor": 34280.0
+   },
+   {
+    "nome": "XP",
+    "categoria": "3M-15M",
+    "valor": 12704.4251
+   },
+   {
+    "nome": "RBR",
+    "categoria": "3M-15M",
+    "valor": 9563.10017
+   },
+   {
+    "nome": "MAUA",
+    "categoria": "3M-15M",
+    "valor": 7121.30149
+   },
+   {
+    "nome": "ARMEN YEGHIA ASDOURIAN",
+    "categoria": "3M-15M",
+    "valor": 3798.77248
+   },
+   {
+    "nome": "GILBERTO SCHINCARIOL JUNIOR",
+    "categoria": "1M-3M",
+    "valor": 2220.63269
+   },
+   {
+    "nome": "MARCOS FERRAZ DE REZENDE",
+    "categoria": "1M-3M",
+    "valor": 1714.0
+   },
+   {
+    "nome": "JOSE AUGUSTO SCHINCARIOL",
+    "categoria": "1M-3M",
+    "valor": 1678.40879
+   },
+   {
+    "nome": "DANIELA MARIA SCHINCARIOL",
+    "categoria": "1M-3M",
+    "valor": 1678.40879
+   },
+   {
+    "nome": "DOROTHY VITORIA ASDOURIAN KECHICHIAN",
+    "categoria": "1M-3M",
+    "valor": 1032.99352
+   },
+   {
+    "nome": "MIRIAN DAL COLLETTO ASDOURIAN",
+    "categoria": "500k-1M",
+    "valor": 990.31492
+   },
+   {
+    "nome": "CARLOS EDUARDO RODRIGUES GOMES",
+    "categoria": "500k-1M",
+    "valor": 776.81051
+   },
+   {
+    "nome": "GUSTAVO SANCHEZ ASDOURIAN",
+    "categoria": "500k-1M",
+    "valor": 575.61262
+   }
+  ]
+ }
+}
