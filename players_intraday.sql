@@ -1,8 +1,11 @@
 -- Tabelas do robô de print do Broadcast (robo_envio_print.v2.ipynb), banco corretoras_peers.
--- Cada ciclo do robô grava 1 linha em raw.players_captura e 6 em raw.players_top3.
+-- Cada ciclo do robô grava 1 linha em raw.players_captura e, em raw.players_corretoras,
+-- 1 linha por corretora visível em cada quadro Players (compras e vendas).
 --
 -- Os valores vêm da leitura de um print: são os da tela, arredondados em duas casas
 -- (ex.: 1,93M = 1.930.000), e são ACUMULADOS do pregão até o momento da captura.
+-- Só entram as corretoras que cabem no quadro (as de maior Vtt de cada lado); a última
+-- linha, quando aparece cortada, fica de fora.
 -- O dado oficial e exato do dia continua em raw.negocios_corretora.
 
 create table if not exists raw.players_captura (
@@ -22,20 +25,34 @@ create table if not exists raw.players_captura (
 create index if not exists players_captura_ticker_data_ref_idx
     on raw.players_captura (ticker, data_ref);
 
-create table if not exists raw.players_top3 (
-    ticker       text        not null,
-    capturado_em timestamptz not null,
-    lado         text        not null check (lado in ('compra', 'venda')),
-    posicao      smallint    not null check (posicao between 1 and 3),
-    corretora    text        not null,              -- nome como aparece na tela
-    vtt          numeric     not null,              -- volume financeiro acumulado, em R$
-    vtt_texto    text        not null,              -- como estava na tela (ex.: 899,10K)
+create table if not exists raw.players_corretoras (
+    ticker          text        not null,
+    capturado_em    timestamptz not null,
+    lado            text        not null check (lado in ('compra', 'venda')),
+    posicao         smallint    not null check (posicao >= 1),   -- ranking por Vtt dentro do lado
+    corretora       text        not null,           -- nome como aparece na tela (pode vir truncado)
+    vtt             numeric     not null,           -- volume financeiro acumulado, em R$
+    vtt_texto       text        not null,           -- como estava na tela (ex.: 899,10K)
+    saldo_vtt       numeric,                        -- coluna Saldo do quadro de vendas (compra − venda), em R$;
+    saldo_vtt_texto text,                           --   nulo nas linhas de compra
     primary key (ticker, capturado_em, lado, posicao),
     foreign key (ticker, capturado_em)
         references raw.players_captura (ticker, capturado_em) on delete cascade
 );
 
+-- Recorte com o TOP 3 de cada lado (o que vai na mensagem do WhatsApp).
+create or replace view raw.players_top3 as
+select ticker, capturado_em, lado, posicao, corretora, vtt, vtt_texto
+from raw.players_corretoras
+where posicao <= 3;
+
 comment on table raw.players_captura is
     'Robô de print do Broadcast: uma linha por captura (cotação, volume total e alertas das conferências).';
-comment on table raw.players_top3 is
-    'Robô de print do Broadcast: TOP 3 compradores e TOP 3 vendedores de cada captura (Vtt acumulado do pregão).';
+comment on table raw.players_corretoras is
+    'Robô de print do Broadcast: todas as corretoras visíveis nos quadros de compras e de vendas em cada captura (Vtt acumulado do pregão).';
+comment on view raw.players_top3 is
+    'TOP 3 compradores e TOP 3 vendedores de cada captura (recorte de raw.players_corretoras).';
+
+-- Histórico: até 18/12/2026 16:42 o robô gravava só o TOP 3, na tabela raw.players_top3.
+-- Em 18/12/2026 ela foi renomeada para raw.players_corretoras (com as colunas de saldo) e
+-- raw.players_top3 passou a ser a view acima. As capturas anteriores têm só 3 linhas por lado.
