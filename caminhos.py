@@ -23,14 +23,53 @@ Uso
 Para conferir a configuração da máquina:  python caminhos.py
 """
 import os
-
-from dotenv import dotenv_values
+import re
 
 _AQUI = os.path.dirname(os.path.abspath(__file__))
 _ENV = os.path.join(_AQUI, ".env")
-# Vale o que está escrito no .env AGORA (e não o que o kernel carregou quando abriu): quem corrige o .env
-# só precisa rodar a célula de novo. Só as variáveis PASTA_* são lidas aqui; as demais seguem com cada notebook.
-_DO_ENV = dotenv_values(_ENV) if os.path.isfile(_ENV) else {}
+
+
+def _ler_env(caminho):
+    """Lê do .env só as variáveis PASTA_*, como texto puro.
+
+    Não usa o python-dotenv de propósito: entre aspas duplas ele interpreta a barra invertida
+    (\\r, \\t, \\n, \\a...) e estraga caminhos do Windows como "C:\\Users\\rafael\\tabelas".
+    Aqui o valor vale exatamente como foi escrito, com ou sem aspas. Fora de aspas, " #" começa um comentário.
+    """
+    if not os.path.isfile(caminho):
+        return {}
+    with open(caminho, "rb") as f:
+        bruto = f.read()
+    try:
+        if bruto[:2] in (b"\xff\xfe", b"\xfe\xff") or b"\x00" in bruto:
+            raise UnicodeError("UTF-16")
+        texto = bruto.decode("utf-8-sig")   # aceita UTF-8 com ou sem BOM
+    except UnicodeError:
+        raise RuntimeError(
+            f"O arquivo .env ({caminho}) não está salvo em UTF-8, por isso não consigo ler.\n"
+            "Abra o .env no VS Code ou no Bloco de Notas e salve com a codificação UTF-8.\n"
+            'Isso costuma acontecer quando o arquivo é criado com ">" no PowerShell (UTF-16) ou salvo como ANSI.'
+        ) from None
+
+    valores = {}
+    for linha in texto.splitlines():
+        m = re.match(r"\s*(?:export\s+)?(PASTA_\w+)\s*=(.*)$", linha)
+        if not m:
+            continue
+        valor = m.group(2).strip()
+        entre_aspas = re.match(r"""(["'])(.*?)\1(?:\s+#.*)?$""", valor)
+        if entre_aspas:
+            valor = entre_aspas.group(2)
+        else:
+            valor = re.split(r"\s+#", valor, maxsplit=1)[0]
+        valores[m.group(1)] = valor.strip()
+    return valores
+
+
+# Vale o que está escrito no .env, e não o que o kernel carregou quando abriu. Depois de um erro daqui,
+# basta corrigir o .env e rodar a célula de novo; se a importação já tinha funcionado, as pastas ficam
+# guardadas até reiniciar o kernel. Só as variáveis PASTA_* são lidas aqui; as demais seguem com cada notebook.
+_DO_ENV = _ler_env(_ENV)
 
 ARQUIVOS_FONTES = ("Avenir Next LT Pro Regular.otf", "Geometos Rounded.ttf")
 
@@ -88,7 +127,7 @@ if _problemas:
     raise RuntimeError(
         f"Configuração de pastas incompleta no .env ({_ENV}):\n"
         + "\n".join(f"  - {p}" for p in _problemas)
-        + "\nCopie o .env.example para .env (se ainda não existir) e preencha as variáveis PASTA_*."
+        + "\nCopie o .env.example para .env (se ainda não existir), preencha as variáveis PASTA_* e rode de novo."
     )
 
 # ---------------------------------------------------------------- raízes de cada máquina (vêm do .env)
