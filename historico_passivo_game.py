@@ -38,10 +38,11 @@ from sqlalchemy import create_engine, text
 
 load_dotenv()
 
+# PASTAS DE CADA MÁQUINA: VÊM DO .env (modelo em .env.example). O caminhos.py confere as variáveis e para aqui se faltar alguma.
+from caminhos import RAIZ_PASSIVO
+
 REPO = os.path.dirname(os.path.abspath(__file__))
-RAIZ_B3 = (r"G:\.shortcut-targets-by-id\1YZLLTFOuLniE6hO7WNHXl2c3MSa4TOv6\X. GAME11\GUARDIAN Institucional"
-           r"\5. Planejamento & Processos\2. 2023\4. Research\2025\5. Inteligência Passivos Guardian"
-           r"\1. ARQUIVOS B3\FORMATADOS")
+RAIZ_B3 = os.path.join(RAIZ_PASSIVO, "1. ARQUIVOS B3", "FORMATADOS")   # mesma pasta do bloco 2 dos notebooks
 MESES = {1: '1. JAN', 2: '2. FEV', 3: '3. MAR', 4: '4. ABR', 5: '5. MAI', 6: '6. JUN',
          7: '7. JUL', 8: '8. AGO', 9: '9. SET', 10: '10. OUT', 11: '11. NOV', 12: '12. DEZ'}
 

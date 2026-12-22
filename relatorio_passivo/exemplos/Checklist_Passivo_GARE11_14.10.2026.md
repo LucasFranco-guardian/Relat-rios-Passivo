@@ -1,0 +1,132 @@
+# Checklist GARE11 14/10/2026 — 130/130 OK — páginas: 1
+
+- ✅ [header] ticker: `GARE11`
+- ✅ [header] data: `14/10/2026`
+- ✅ [01] PREÇO FECHAMENTO: `8,69`
+- ✅ [01] PREÇO MÁXIMO: `8,72`
+- ✅ [01] PREÇO MÍNIMO: `8,56`
+- ✅ [01] FECHAMENTO D-1: `8,60`
+- ✅ [01] PREÇO MÉDIO: `8,65`
+- ✅ [01] VAR PMxPF: `0,5%`
+- ✅ [01] VARIAÇÃO GARE11: `1,05%`
+- ✅ [01] VAR IFIX SEG: `0,0%`
+- ✅ [01] VAR IFIX: `0,1%`
+- ✅ [01] VOL TOTAL (MM): `5,15`
+- ✅ [01] VOLUME B3: `68%`
+- ✅ [01] DAYTRADE: `32%`
+- ✅ [01] TAXA SHORT: `0,0%`
+- ✅ [01] VOL SHORT (MM): `0,31`
+- ✅ [02] top_sold XP: `XP 1.723 33% 26% R$ 8,67`
+- ✅ [02] top_sold GENIAL: `GENIAL 1.245 24% 30% R$ 8,67`
+- ✅ [02] top_sold BTG PACTUAL: `BTG PACTUAL 671 13% 5% R$ 8,64`
+- ✅ [02] top_sold NU INVEST: `NU INVEST 320 6% 7% R$ 8,64`
+- ✅ [02] top_sold IDEAL: `IDEAL 301 6% 6% R$ 8,66`
+- ✅ [02] top_sold UBS: `UBS 235 5% 5% R$ 8,66`
+- ✅ [02] top_sold INTER: `INTER 188 4% 6% R$ 8,64`
+- ✅ [02] top_sold Others: `Others 469 9% 15% R$ 8,65`
+- ✅ [02] top_bought GENIAL: `GENIAL 1.227 24% 31% R$ 8,66`
+- ✅ [02] top_bought IDEAL: `IDEAL 889 17% 14% R$ 8,65`
+- ✅ [02] top_bought UBS: `UBS 740 14% 5% R$ 8,68`
+- ✅ [02] top_bought XP: `XP 686 13% 16% R$ 8,66`
+- ✅ [02] top_bought NU INVEST: `NU INVEST 472 9% 10% R$ 8,65`
+- ✅ [02] top_bought INTER: `INTER 344 7% 8% R$ 8,65`
+- ✅ [02] top_bought BTG PACTUAL: `BTG PACTUAL 273 5% 5% R$ 8,68`
+- ✅ [02] top_bought Others: `Others 523 10% 12% R$ 8,65`
+- ✅ [02] saldo XP: `XP -1.037`
+- ✅ [02] saldo BTG PACTUAL: `BTG PACTUAL -398`
+- ✅ [02] saldo MORGAN STANLEY: `MORGAN STANLEY -56`
+- ✅ [02] saldo GENIAL: `GENIAL -18`
+- ✅ [02] saldo NECTON: `NECTON -13`
+- ✅ [02] saldo PAGINVEST: `PAGINVEST -7`
+- ✅ [02] saldo C6: `C6 -6`
+- ✅ [02] saldo RENASCENÇA: `RENASCENÇA -2`
+- ✅ [03] venda_pf 0-1k: `4,96%`
+- ✅ [03] venda_pf 1k-5k: `9,96%`
+- ✅ [03] venda_pf 5k-20k: `19,59%`
+- ✅ [03] venda_pf 20k-50k: `18,15%`
+- ✅ [03] venda_pf 50k-100k: `3,86%`
+- ✅ [03] venda_pf 100k-500k: `4,98%`
+- ✅ [03] venda_pf 1M-3M: `7,32%`
+- ✅ [03] venda_pj 1k-5k: `0,04%`
+- ✅ [03] venda_pj 5k-20k: `0,27%`
+- ✅ [03] venda_pj 100k-500k: `5,81%`
+- ✅ [03] venda_pj 1M-3M: `2,83%`
+- ✅ [03] venda_pj >15M: `22,23%`
+- ✅ [03] compra_pf 0-1k: `12,89%`
+- ✅ [03] compra_pf 1k-5k: `12,61%`
+- ✅ [03] compra_pf 5k-20k: `21,54%`
+- ✅ [03] compra_pf 20k-50k: `6,40%`
+- ✅ [03] compra_pf 50k-100k: `6,37%`
+- ✅ [03] compra_pf 100k-500k: `5,93%`
+- ✅ [03] compra_pf 500k-1M: `0,36%`
+- ✅ [03] compra_pf 3M-15M: `0,58%`
+- ✅ [03] compra_pj 0-1k: `0,05%`
+- ✅ [03] compra_pj 5k-20k: `1,23%`
+- ✅ [03] compra_pj 20k-50k: `0,58%`
+- ✅ [03] compra_pj 50k-100k: `5,74%`
+- ✅ [03] compra_pj 100k-500k: `5,03%`
+- ✅ [03] compra_pj 500k-1M: `7,12%`
+- ✅ [03] compra_pj 3M-15M: `13,57%`
+- ✅ [04] vendedores PATRIA RENDA URBANA : `PJ 458 >15M`
+- ✅ [04] vendedores PATRIA RECEBIVEIS IM: `PJ 309 >15M`
+- ✅ [04] vendedores MARCOS ALBERTO CABAL: `PF 258 1M-3M`
+- ✅ [04] vendedores ORTOTEC - SERVICOS E: `PJ 205 0-1k`
+- ✅ [04] vendedores SERGIO ROBERTO GOMES: `PF 176 0-1k`
+- ✅ [04] vendedores SOLAR ADMINISTRADORA: `PJ 100 1M-3M`
+- ✅ [04] vendedores MARINA CRUZ BOTELHO: `PF 65 0-1k`
+- ✅ [04] vendedores SILVIA JEHA BUENO DE: `PF 52 0-1k`
+- ✅ [04] vendedores ALCIONE JORGE CENTEN: `PF 44 0-1k`
+- ✅ [04] vendedores WAGNER DE OLIVEIRA C: `PF 43 0-1k`
+- ✅ [04] vendedores TOTAL: `TOTAL – – 1.710`
+- ✅ [04] compradores UBS AG, LONDON BRANC: `PJ 478 3M-15M`
+- ✅ [04] compradores TREND ETF IFIX FUNDO: `PJ 251 500k-1M`
+- ✅ [04] compradores MORGAN STANLEY URUGU: `PJ 202 100k-500k`
+- ✅ [04] compradores XTX MARKETS TRADING : `PJ 177 100k-500k`
+- ✅ [04] compradores CARLOS EDUARDO OLIVE: `PF 68 50k-100k`
+- ✅ [04] compradores GUSTAVO FIGUEIREDO M: `PF 62 500k-1M`
+- ✅ [04] compradores FLAVIO GUIMARAES MON: `PF 52 50k-100k`
+- ✅ [04] compradores LINEKER PEREIRA DE A: `PF 50 50k-100k`
+- ✅ [04] compradores ANTONIO WILSON CAMPO: `PF 46 100k-500k`
+- ✅ [04] compradores ADRIANO MIOTTO: `PF 35 100k-500k`
+- ✅ [04] compradores TOTAL: `TOTAL – – 1.423`
+- ✅ [05] pf 0-1k: `3,52%`
+- ✅ [05] pf 1k-5k: `11,39%`
+- ✅ [05] pf 5k-20k: `21,12%`
+- ✅ [05] pf 20k-50k: `15,93%`
+- ✅ [05] pf 50k-100k: `10,26%`
+- ✅ [05] pf 100k-500k: `13,51%`
+- ✅ [05] pf 500k-1M: `2,09%`
+- ✅ [05] pf 1M-3M: `1,59%`
+- ✅ [05] pf 3M-15M: `0,67%`
+- ✅ [05] cotistas 0-1k: `65,3%`
+- ✅ [05] cotistas 1k-5k: `21,9%`
+- ✅ [05] cotistas 5k-20k: `9,5%`
+- ✅ [05] cotistas 20k-50k: `2,3%`
+- ✅ [05] cotistas 50k-100k: `0,7%`
+- ✅ [05] cotistas 100k-500k: `0,3%`
+- ✅ [05] cotistas 500k-1M: `0,0%`
+- ✅ [05] cotistas 1M-3M: `0,0%`
+- ✅ [05] cotistas 3M-15M: `0,0%`
+- ✅ [05] cotistas >15M: `0,0%`
+- ✅ [05] PF %: `80%`
+- ✅ [05] PJ %: `20%`
+- ✅ [05] ENTRADA - DIA: `1.473`
+- ✅ [05] SAÍDA - DIA: `1.053`
+- ✅ [05] ENTRADA - MÊS: `15.718`
+- ✅ [05] SAÍDA - MÊS: `11.202`
+- ✅ [05] TOTAL: `568.428`
+- ✅ [05] maiores XP: `>15M 190.686`
+- ✅ [05] maiores PATRIA: `>15M 141.409`
+- ✅ [05] maiores BTG: `>15M 37.892`
+- ✅ [05] maiores NAVI: `>15M 20.289`
+- ✅ [05] maiores VALORA: `>15M 18.259`
+- ✅ [05] maiores IRIDIUM: `>15M 17.253`
+- ✅ [05] maiores SAFRA: `>15M 15.687`
+- ✅ [05] maiores GUARDIAN: `3M-15M 14.331`
+- ✅ [05] maiores SERGIO TUFIK: `3M-15M 6.604`
+- ✅ [05] maiores MANATI: `3M-15M 6.464`
+- ✅ [05] maiores LUIS STUHLBERGER: `3M-15M 5.955`
+- ✅ [05] maiores CAIXA: `3M-15M 5.480`
+- ✅ [05] maiores UBS AG, LONDON BRA: `3M-15M 4.424`
+- ✅ [05] maiores RODRIGO ABUD: `3M-15M 4.381`
+- ✅ [05] maiores TIVIO: `3M-15M 4.269`

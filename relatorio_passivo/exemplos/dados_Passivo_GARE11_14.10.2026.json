@@ -1,0 +1,550 @@
+{
+ "fundo": {
+  "ticker": "GARE11"
+ },
+ "data": "14/10/2026",
+ "highlights": {
+  "preco_fech": 8.69,
+  "preco_max": 8.72,
+  "preco_min": 8.56,
+  "fech_d1": 8.6,
+  "preco_med": 8.65,
+  "var_pmxpf": 0.0046242774566473,
+  "variacao": 0.010465116279069752,
+  "var_ifix_seg": -0.00015148752745401981,
+  "var_ifix": 0.0006656256248149558,
+  "vol_total_mm": 5.154644800000001,
+  "volume_b3": 0.6797127209919067,
+  "daytrade": 0.32028727900809334,
+  "taxa_short": 0.0001,
+  "vol_short_mm": 0.31430484000000003
+ },
+ "market_maker": {
+  "top_sold": [
+   {
+    "nome": "XP",
+    "volume": 1723.22498,
+    "part_dia": 0.3343,
+    "part_mes": 0.25807867553160146,
+    "preco_medio": 8.668
+   },
+   {
+    "nome": "GENIAL",
+    "volume": 1245.18622,
+    "part_dia": 0.2416,
+    "part_mes": 0.3021621915341677,
+    "preco_medio": 8.6653
+   },
+   {
+    "nome": "BTG PACTUAL",
+    "volume": 671.38338,
+    "part_dia": 0.13019999999999998,
+    "part_mes": 0.0544191409224479,
+    "preco_medio": 8.6415
+   },
+   {
+    "nome": "NU INVEST",
+    "volume": 320.43488,
+    "part_dia": 0.0622,
+    "part_mes": 0.07032183326282,
+    "preco_medio": 8.644
+   },
+   {
+    "nome": "IDEAL",
+    "volume": 301.24118,
+    "part_dia": 0.0584,
+    "part_mes": 0.058406250712987974,
+    "preco_medio": 8.6628
+   },
+   {
+    "nome": "UBS",
+    "volume": 235.37258,
+    "part_dia": 0.045700000000000005,
+    "part_mes": 0.04642875427443215,
+    "preco_medio": 8.6607
+   },
+   {
+    "nome": "INTER",
+    "volume": 188.35674,
+    "part_dia": 0.0365,
+    "part_mes": 0.06497145154747253,
+    "preco_medio": 8.6414
+   },
+   {
+    "nome": "Others",
+    "volume": 469.44484,
+    "part_dia": 0.0911,
+    "part_mes": 0.14521170221407032,
+    "preco_medio": 8.646889999999999
+   }
+  ],
+  "top_bought": [
+   {
+    "nome": "GENIAL",
+    "volume": 1227.16879,
+    "part_dia": 0.23809999999999998,
+    "part_mes": 0.30742862415714195,
+    "preco_medio": 8.6595
+   },
+   {
+    "nome": "IDEAL",
+    "volume": 889.05624,
+    "part_dia": 0.1725,
+    "part_mes": 0.14044290830164838,
+    "preco_medio": 8.6507
+   },
+   {
+    "nome": "UBS",
+    "volume": 739.86199,
+    "part_dia": 0.1435,
+    "part_mes": 0.046864056176758956,
+    "preco_medio": 8.6812
+   },
+   {
+    "nome": "XP",
+    "volume": 685.89294,
+    "part_dia": 0.1331,
+    "part_mes": 0.15523662673224087,
+    "preco_medio": 8.6608
+   },
+   {
+    "nome": "NU INVEST",
+    "volume": 471.97136,
+    "part_dia": 0.0916,
+    "part_mes": 0.10486528737860652,
+    "preco_medio": 8.645
+   },
+   {
+    "nome": "INTER",
+    "volume": 344.40947,
+    "part_dia": 0.0668,
+    "part_mes": 0.0796260687354923,
+    "preco_medio": 8.6468
+   },
+   {
+    "nome": "BTG PACTUAL",
+    "volume": 273.04828999999995,
+    "part_dia": 0.053,
+    "part_mes": 0.04709128365641191,
+    "preco_medio": 8.6792
+   },
+   {
+    "nome": "Others",
+    "volume": 523.23572,
+    "part_dia": 0.1015,
+    "part_mes": 0.1184451448616991,
+    "preco_medio": 8.65085294117647
+   }
+  ],
+  "saldo": [
+   {
+    "nome": "XP",
+    "saldo": -1037.33204
+   },
+   {
+    "nome": "BTG PACTUAL",
+    "saldo": -398.33509000000004
+   },
+   {
+    "nome": "MORGAN STANLEY",
+    "saldo": -55.525169999999996
+   },
+   {
+    "nome": "GENIAL",
+    "saldo": -18.01743
+   },
+   {
+    "nome": "NECTON",
+    "saldo": -12.70214
+   },
+   {
+    "nome": "PAGINVEST",
+    "saldo": -6.75481
+   },
+   {
+    "nome": "C6",
+    "saldo": -6.25787
+   },
+   {
+    "nome": "RENASCENÇA",
+    "saldo": -1.5535999999999999
+   }
+  ]
+ },
+ "participacao_pf_pj": {
+  "faixas": [
+   "0-1k",
+   "1k-5k",
+   "5k-20k",
+   "20k-50k",
+   "50k-100k",
+   "100k-500k",
+   "500k-1M",
+   "1M-3M",
+   "3M-15M",
+   ">15M"
+  ],
+  "venda_pf": [
+   4.96,
+   9.96,
+   19.59,
+   18.15,
+   3.86,
+   4.98,
+   0,
+   7.32,
+   0,
+   0
+  ],
+  "venda_pj": [
+   0,
+   0.04,
+   0.27,
+   0,
+   0,
+   5.81,
+   0,
+   2.83,
+   0,
+   22.23
+  ],
+  "compra_pf": [
+   12.89,
+   12.61,
+   21.54,
+   6.4,
+   6.37,
+   5.93,
+   0.36,
+   0,
+   0.58,
+   0
+  ],
+  "compra_pj": [
+   0.05,
+   0,
+   1.23,
+   0.58,
+   5.74,
+   5.03,
+   7.12,
+   0,
+   13.57,
+   0
+  ]
+ },
+ "vendedores": {
+  "lista": [
+   {
+    "nome": "PATRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIARIO - RE",
+    "cat_antiga": ">15M",
+    "pf_pj": "PJ",
+    "valor": 457.72837,
+    "cat_atual": ">15M",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "PATRIA RECEBIVEIS IMOBILIARIOS - FIM- RESPONSABILIDADE LIMIT",
+    "cat_antiga": ">15M",
+    "pf_pj": "PJ",
+    "valor": 308.78177,
+    "cat_atual": ">15M",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "MARCOS ALBERTO CABALEIRO FERNANDEZ",
+    "cat_antiga": "1M-3M",
+    "pf_pj": "PF",
+    "valor": 258.10169,
+    "cat_atual": "1M-3M",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "ORTOTEC - SERVICOS E CONSULTORIA ORTOPEDICA LTDA",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PJ",
+    "valor": 205.00579000000002,
+    "cat_atual": "0-1k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "SERGIO ROBERTO GOMES GONCALVES",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PF",
+    "valor": 175.538,
+    "cat_atual": "0-1k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "SOLAR ADMINISTRADORA LTDA",
+    "cat_antiga": "1M-3M",
+    "pf_pj": "PJ",
+    "valor": 99.935,
+    "cat_atual": "1M-3M",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "MARINA CRUZ BOTELHO",
+    "cat_antiga": "50k-100k",
+    "pf_pj": "PF",
+    "valor": 65.175,
+    "cat_atual": "0-1k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "SILVIA JEHA BUENO DE AZEVEDO",
+    "cat_antiga": "50k-100k",
+    "pf_pj": "PF",
+    "valor": 52.11393,
+    "cat_atual": "0-1k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "ALCIONE JORGE CENTENO BALDINI",
+    "cat_antiga": "20k-50k",
+    "pf_pj": "PF",
+    "valor": 44.319,
+    "cat_atual": "0-1k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "WAGNER DE OLIVEIRA CLIMACO DA CUNHA",
+    "cat_antiga": "20k-50k",
+    "pf_pj": "PF",
+    "valor": 43.45,
+    "cat_atual": "0-1k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   }
+  ],
+  "total": 1710.1485500000001
+ },
+ "compradores": {
+  "lista": [
+   {
+    "nome": "UBS AG, LONDON BRANCH",
+    "cat_antiga": "3M-15M",
+    "pf_pj": "PJ",
+    "valor": 478.34974,
+    "cat_atual": "3M-15M",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "TREND ETF IFIX FUNDO DE INDICE",
+    "cat_antiga": "500k-1M",
+    "pf_pj": "PJ",
+    "valor": 251.18445,
+    "cat_atual": "500k-1M",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "MORGAN STANLEY URUGUAY LTDA",
+    "cat_antiga": "50k-100k",
+    "pf_pj": "PJ",
+    "valor": 202.39010000000002,
+    "cat_atual": "100k-500k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "XTX MARKETS TRADING LIMITED",
+    "cat_antiga": "NC",
+    "pf_pj": "PJ",
+    "valor": 177.19779,
+    "cat_atual": "100k-500k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "CARLOS EDUARDO OLIVEIRA SANTOS",
+    "cat_antiga": "NC",
+    "pf_pj": "PF",
+    "valor": 68.46851,
+    "cat_atual": "50k-100k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "GUSTAVO FIGUEIREDO MAIA",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PF",
+    "valor": 61.699,
+    "cat_atual": "500k-1M",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "FLAVIO GUIMARAES MONTEIRO",
+    "cat_antiga": "NC",
+    "pf_pj": "PF",
+    "valor": 52.14,
+    "cat_atual": "50k-100k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "LINEKER PEREIRA DE ARAUJO",
+    "cat_antiga": "NC",
+    "pf_pj": "PF",
+    "valor": 50.41069,
+    "cat_atual": "50k-100k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "ANTONIO WILSON CAMPOS DE ASSIS",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PF",
+    "valor": 46.117830000000005,
+    "cat_atual": "100k-500k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   },
+   {
+    "nome": "ADRIANO MIOTTO",
+    "cat_antiga": "100k-500k",
+    "pf_pj": "PF",
+    "valor": 34.99463,
+    "cat_atual": "100k-500k",
+    "gare15": "AUSENTE",
+    "galg15": "AUSENTE"
+   }
+  ],
+  "total": 1422.95274
+ },
+ "cotas_faixa": {
+  "pf_faixa": [
+   3.52,
+   11.39,
+   21.12,
+   15.93,
+   10.26,
+   13.51,
+   2.09,
+   1.59,
+   0.67,
+   0.0
+  ],
+  "pj_faixa": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.25,
+   0.2,
+   0.56,
+   2.75,
+   16.17
+  ],
+  "cotistas": [
+   65.3,
+   21.9,
+   9.5,
+   2.3,
+   0.7,
+   0.3,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pf": 0.8008752056346432,
+  "pj": 0.1991247943653568,
+  "mov": {
+   "entrada_dia": 1473,
+   "saida_dia": 1053,
+   "entrada_mes": 15718,
+   "saida_mes": 11202,
+   "total": 568428
+  },
+  "maiores": [
+   {
+    "nome": "XP",
+    "categoria": ">15M",
+    "valor": 190686.02563999998
+   },
+   {
+    "nome": "PATRIA",
+    "categoria": ">15M",
+    "valor": 141409.33719
+   },
+   {
+    "nome": "BTG",
+    "categoria": ">15M",
+    "valor": 37892.02372999999
+   },
+   {
+    "nome": "NAVI",
+    "categoria": ">15M",
+    "valor": 20289.38593
+   },
+   {
+    "nome": "VALORA",
+    "categoria": ">15M",
+    "valor": 18258.75018
+   },
+   {
+    "nome": "IRIDIUM",
+    "categoria": ">15M",
+    "valor": 17253.33456
+   },
+   {
+    "nome": "SAFRA",
+    "categoria": ">15M",
+    "valor": 15686.94468
+   },
+   {
+    "nome": "GUARDIAN",
+    "categoria": "3M-15M",
+    "valor": 14330.55734
+   },
+   {
+    "nome": "SERGIO TUFIK",
+    "categoria": "3M-15M",
+    "valor": 6603.948119999999
+   },
+   {
+    "nome": "MANATI",
+    "categoria": "3M-15M",
+    "valor": 6464.204229999999
+   },
+   {
+    "nome": "LUIS STUHLBERGER",
+    "categoria": "3M-15M",
+    "valor": 5954.69215
+   },
+   {
+    "nome": "CAIXA",
+    "categoria": "3M-15M",
+    "valor": 5479.583779999999
+   },
+   {
+    "nome": "UBS AG, LONDON BRANCH",
+    "categoria": "3M-15M",
+    "valor": 4423.653189999999
+   },
+   {
+    "nome": "RODRIGO ABUD",
+    "categoria": "3M-15M",
+    "valor": 4380.93315
+   },
+   {
+    "nome": "TIVIO",
+    "categoria": "3M-15M",
+    "valor": 4268.76263
+   }
+  ]
+ }
+}

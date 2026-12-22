@@ -1,0 +1,114 @@
+# Checklist GAME11 14/10/2026 — 112/112 OK — páginas: 1
+
+- ✅ [header] ticker: `GAME11`
+- ✅ [header] data: `14/10/2026`
+- ✅ [01] PREÇO FECHAMENTO: `8,57`
+- ✅ [01] PREÇO MÁXIMO: `8,77`
+- ✅ [01] PREÇO MÍNIMO: `8,57`
+- ✅ [01] FECHAMENTO D-1: `8,61`
+- ✅ [01] PREÇO MÉDIO: `8,68`
+- ✅ [01] VAR PMxPF: `-1,3%`
+- ✅ [01] VARIAÇÃO GAME11: `-0,46%`
+- ✅ [01] VAR IFIX SEG: `-0,1%`
+- ✅ [01] VAR IFIX: `0,1%`
+- ✅ [01] VOL TOTAL (MM): `0,27`
+- ✅ [01] VOLUME B3: `71%`
+- ✅ [01] DAYTRADE: `29%`
+- ✅ [02] top_sold XP: `XP 142 53% 64% R$ 8,67`
+- ✅ [02] top_sold IDEAL: `IDEAL 63 23% 3% R$ 8,70`
+- ✅ [02] top_sold UBS: `UBS 26 10% 13% R$ 8,71`
+- ✅ [02] top_sold BTG PACTUAL: `BTG PACTUAL 22 8% 11% R$ 8,73`
+- ✅ [02] top_sold INTER: `INTER 8 3% 3% R$ 8,70`
+- ✅ [02] top_sold NU INVEST: `NU INVEST 5 2% 3% R$ 8,73`
+- ✅ [02] top_sold GENIAL: `GENIAL 1 0% 1% R$ 8,68`
+- ✅ [02] top_sold Others: `Others 3 1% 3% R$ 8,69`
+- ✅ [02] top_bought ATIVA: `ATIVA 87 32% 0% R$ 8,70`
+- ✅ [02] top_bought XP: `XP 78 29% 25% R$ 8,68`
+- ✅ [02] top_bought DAYCOVAL: `DAYCOVAL 65 24% 35% R$ 8,68`
+- ✅ [02] top_bought UBS: `UBS 29 11% 12% R$ 8,69`
+- ✅ [02] top_bought NU INVEST: `NU INVEST 3 1% 3% R$ 8,70`
+- ✅ [02] top_bought INTER: `INTER 3 1% 3% R$ 8,62`
+- ✅ [02] top_bought BTG PACTUAL: `BTG PACTUAL 2 1% 12% R$ 8,68`
+- ✅ [02] top_bought Others: `Others 4 2% 9% R$ 8,68`
+- ✅ [02] saldo XP: `XP -64`
+- ✅ [02] saldo IDEAL: `IDEAL -63`
+- ✅ [02] saldo BTG PACTUAL: `BTG PACTUAL -20`
+- ✅ [02] saldo INTER: `INTER -6`
+- ✅ [02] saldo NU INVEST: `NU INVEST -2`
+- ✅ [02] saldo NECTON: `NECTON -1`
+- ✅ [03] venda_pf 0-1k: `2,93%`
+- ✅ [03] venda_pf 1k-5k: `9,70%`
+- ✅ [03] venda_pf 20k-50k: `2,73%`
+- ✅ [03] venda_pf 100k-500k: `11,38%`
+- ✅ [03] venda_pj 20k-50k: `7,16%`
+- ✅ [03] venda_pj 100k-500k: `33,12%`
+- ✅ [03] venda_pj 3M-15M: `32,97%`
+- ✅ [03] compra_pf 0-1k: `4,81%`
+- ✅ [03] compra_pf 1k-5k: `3,91%`
+- ✅ [03] compra_pf 5k-20k: `9,32%`
+- ✅ [03] compra_pj 1k-5k: `2,31%`
+- ✅ [03] compra_pj 100k-500k: `45,52%`
+- ✅ [03] compra_pj >15M: `34,14%`
+- ✅ [04] vendedores XTX MARKETS TRADING : `PJ 62 50k-100k`
+- ✅ [04] vendedores FDO INV IMOB - FII R: `PJ 62 3M-15M`
+- ✅ [04] vendedores JULIEN AVRIL: `PF 21 100k-500k`
+- ✅ [04] vendedores XP INVESTIMENTOS CCT: `PJ 13 5k-20k`
+- ✅ [04] vendedores ALAN DE SOUSA MENDES: `PF 4 0-1k`
+- ✅ [04] vendedores EDSON DE MARQUES: `PF 4 20k-50k`
+- ✅ [04] vendedores MARCIA REJANE LUCENA: `PF 4 0-1k`
+- ✅ [04] vendedores RODRIGO BERNARDELLO : `PF 3 0-1k`
+- ✅ [04] vendedores DANILO VALDIR RODRIG: `PF 2 0-1k`
+- ✅ [04] vendedores ELIANDRO FURLANETTO : `PF 2 0-1k`
+- ✅ [04] vendedores TOTAL: `TOTAL – – 179`
+- ✅ [04] compradores INTER HEDGE FUNDO DE: `PJ 86 100k-500k`
+- ✅ [04] compradores GUARDIAN STRATEGY FI: `PJ 64 >15M`
+- ✅ [04] compradores VITOR ANTONIO ARALDI: `PF 9 5k-20k`
+- ✅ [04] compradores MAURI ANTONIO TENELL: `PF 4 5k-20k`
+- ✅ [04] compradores GLAUZYONES ESTEVES D: `PF 3 5k-20k`
+- ✅ [04] compradores NATALIA MOURA GOMES : `PF 3 1k-5k`
+- ✅ [04] compradores RIGEL COVE LP: `PJ 3 1k-5k`
+- ✅ [04] compradores JOSE ADENAWER FELICI: `PF 2 1k-5k`
+- ✅ [04] compradores LIRO ZUGE: `PJ 2 1k-5k`
+- ✅ [04] compradores RUY JINYTI KINUKAWA: `PF 1 1k-5k`
+- ✅ [04] compradores TOTAL: `TOTAL – – 177`
+- ✅ [05] pf 0-1k: `1,12%`
+- ✅ [05] pf 1k-5k: `2,75%`
+- ✅ [05] pf 5k-20k: `4,46%`
+- ✅ [05] pf 20k-50k: `2,49%`
+- ✅ [05] pf 50k-100k: `1,17%`
+- ✅ [05] pf 100k-500k: `1,73%`
+- ✅ [05] pf 500k-1M: `1,20%`
+- ✅ [05] pf 1M-3M: `3,42%`
+- ✅ [05] pf 3M-15M: `1,56%`
+- ✅ [05] cotistas 0-1k: `78,4%`
+- ✅ [05] cotistas 1k-5k: `14,6%`
+- ✅ [05] cotistas 5k-20k: `5,6%`
+- ✅ [05] cotistas 20k-50k: `1,0%`
+- ✅ [05] cotistas 50k-100k: `0,2%`
+- ✅ [05] cotistas 100k-500k: `0,1%`
+- ✅ [05] cotistas 500k-1M: `0,0%`
+- ✅ [05] cotistas 1M-3M: `0,0%`
+- ✅ [05] cotistas 3M-15M: `0,0%`
+- ✅ [05] cotistas >15M: `0,0%`
+- ✅ [05] PF %: `20%`
+- ✅ [05] PJ %: `80%`
+- ✅ [05] ENTRADA - DIA: `22`
+- ✅ [05] SAÍDA - DIA: `30`
+- ✅ [05] ENTRADA - MÊS: `381`
+- ✅ [05] SAÍDA - MÊS: `344`
+- ✅ [05] TOTAL: `20.338`
+- ✅ [05] maiores GUARDIAN: `>15M 93.251`
+- ✅ [05] maiores CAPITANIA: `>15M 37.323`
+- ✅ [05] maiores FATOR: `>15M 34.280`
+- ✅ [05] maiores XP: `3M-15M 12.704`
+- ✅ [05] maiores RBR: `3M-15M 9.563`
+- ✅ [05] maiores MAUA: `3M-15M 7.121`
+- ✅ [05] maiores ARMEN YEGHIA ASDOU: `3M-15M 3.799`
+- ✅ [05] maiores GILBERTO SCHINCARI: `1M-3M 2.221`
+- ✅ [05] maiores MARCOS FERRAZ DE R: `1M-3M 1.714`
+- ✅ [05] maiores JOSE AUGUSTO SCHIN: `1M-3M 1.678`
+- ✅ [05] maiores DANIELA MARIA SCHI: `1M-3M 1.678`
+- ✅ [05] maiores DOROTHY VITORIA AS: `1M-3M 1.033`
+- ✅ [05] maiores MIRIAN DAL COLLETT: `500k-1M 990`
+- ✅ [05] maiores CARLOS EDUARDO ROD: `500k-1M 777`
+- ✅ [05] maiores GUSTAVO SANCHEZ AS: `500k-1M 576`
