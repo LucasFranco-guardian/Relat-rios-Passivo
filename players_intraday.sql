@@ -35,6 +35,8 @@ create table if not exists raw.players_corretoras (
     vtt_texto       text        not null,           -- como estava na tela (ex.: 899,10K)
     saldo_vtt       numeric,                        -- coluna Saldo do quadro de vendas (compra − venda), em R$;
     saldo_vtt_texto text,                           --   nulo nas linhas de compra
+    med             numeric,                        -- coluna Med: preço médio das compras (ou das vendas) da
+                                                    --   corretora, 4 casas; nulo antes de 22/12/2026
     primary key (ticker, capturado_em, lado, posicao),
     foreign key (ticker, capturado_em)
         references raw.players_captura (ticker, capturado_em) on delete cascade
@@ -42,7 +44,7 @@ create table if not exists raw.players_corretoras (
 
 -- Recorte com o TOP 3 de cada lado (o que vai na mensagem do WhatsApp).
 create or replace view raw.players_top3 as
-select ticker, capturado_em, lado, posicao, corretora, vtt, vtt_texto
+select ticker, capturado_em, lado, posicao, corretora, vtt, vtt_texto, med
 from raw.players_corretoras
 where posicao <= 3;
 
@@ -56,3 +58,6 @@ comment on view raw.players_top3 is
 -- Histórico: até 18/12/2026 16:42 o robô gravava só o TOP 3, na tabela raw.players_top3.
 -- Em 18/12/2026 ela foi renomeada para raw.players_corretoras (com as colunas de saldo) e
 -- raw.players_top3 passou a ser a view acima. As capturas anteriores têm só 3 linhas por lado.
+-- Em 22/12/2026 entrou a coluna med (em banco já criado:
+--   alter table raw.players_corretoras add column if not exists med numeric;
+-- e recriar a view acima).
